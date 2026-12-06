@@ -1,0 +1,24 @@
+
+ NSTEP =    20000   TIME(PS) =     166.900  TEMP(K) =   300.54  PRESS =     0.0
+ Etot   =   -221312.5449  EKtot   =     79234.8775  EPtot      =   -300547.4224
+ BOND   =     53791.3302  ANGLE   =      3683.3688  DIHED      =      5756.6434
+ 1-4 NB =      1671.5581  1-4 EEL =     15062.6362  VDWAALS    =     51560.3404
+ EELEC  =   -418941.4244  EHBOND  =         0.0000  RESTRAINT  =         0.5681
+ DFTBESCF=   -13132.4432
+ EAMBER (non-restraint)  =   -300547.9904
+ Ewald error estimate:   0.6911E-02
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.000
+               : Gen. Dist. Coord. =     0.568
+===============================================================================
+
+| Final Performance Info:
+| -----------------------------------------------------
+| Average timings for last     100 steps:
+|     Elapsed(s) =     225.70 Per Step(ms) =    2256.97
+|         ns/day =       0.04   seconds/ns = 2256970.84
+|
+| Average timings for all steps:
+|     Elapsed(s) =   44710.40 Per Step(ms) =    2235.52
+|         ns/day =       0.04   seconds/ns = 2235520.06
+| -----------------------------------------------------
+

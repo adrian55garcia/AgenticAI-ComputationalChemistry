@@ -1,0 +1,46 @@
+# window 33: xi0 = 0.150 A
+# restraint 1 = umbrella on xi = CV4 - CV3 - CV1 (generalized distance, E = rk2 (xi - xi0)^2)
+&rst
+  iat = 7075,7078, 53451,7075, 1900,53453,
+  rstwt = 1.0, -1.0, -1.0,
+  r1 = -9.850, r2 = 0.150, r3 = 0.150, r4 = 10.150,
+  rk2 = 100.0, rk3 = 100.0,
+/
+# restraints 2-7 = monitors (zero force) of CV1 ... CV6
+&rst   ! CV1: GLU119@OE1 - WAT15896@H2
+  iat = 1900, 53453,
+  r1 = 0.0, r2 = 0.0, r3 = 99.0, r4 = 100.0, rk2 = 0.0, rk3 = 0.0,
+/
+&rst   ! CV2: WAT15896@H2 - WAT15896@O
+  iat = 53453, 53451,
+  r1 = 0.0, r2 = 0.0, r3 = 99.0, r4 = 100.0, rk2 = 0.0, rk3 = 0.0,
+/
+&rst   ! CV3: WAT15896@O - ATP451@PG
+  iat = 53451, 7075,
+  r1 = 0.0, r2 = 0.0, r3 = 99.0, r4 = 100.0, rk2 = 0.0, rk3 = 0.0,
+/
+&rst   ! CV4: ATP451@PG - ATP451@O3B
+  iat = 7075, 7078,
+  r1 = 0.0, r2 = 0.0, r3 = 99.0, r4 = 100.0, rk2 = 0.0, rk3 = 0.0,
+/
+&rst   ! CV5: MG452 - ATP451@O3G
+  iat = 7117, 7077,
+  r1 = 0.0, r2 = 0.0, r3 = 99.0, r4 = 100.0, rk2 = 0.0, rk3 = 0.0,
+/
+&rst   ! CV6: WAT15896@H2 - ATP451@O3G
+  iat = 53453, 7077,
+  r1 = 0.0, r2 = 0.0, r3 = 99.0, r4 = 100.0, rk2 = 0.0, rk3 = 0.0,
+/
+# restraints 8-10 = flat-bottom walls keeping the 3 waters on Mg (as in the ASM run)
+&rst
+  iat = 7117, 7542,
+  r1 = 1.0, r2 = 2.0, r3 = 2.4, r4 = 10.0, rk2 = 0.0, rk3 = 30.0,
+/
+&rst
+  iat = 7117, 7545,
+  r1 = 1.0, r2 = 2.0, r3 = 2.4, r4 = 10.0, rk2 = 0.0, rk3 = 30.0,
+/
+&rst
+  iat = 7117, 7548,
+  r1 = 1.0, r2 = 2.0, r3 = 2.4, r4 = 10.0, rk2 = 0.0, rk3 = 30.0,
+/

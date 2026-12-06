@@ -1,0 +1,7 @@
+$STRINGSETUP
+dir = "results/"
+remove_z_bias = .false.
+fix_ends = .true.
+preparation_steps = 500
+guess_file = "guess"
+$END

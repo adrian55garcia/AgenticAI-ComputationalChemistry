@@ -1,0 +1,12 @@
+# profile  dG_TS1  err  dG_INT  err  coord_R  coord_TS1  coord_INT   (kcal/mol; coord = s or xi)
+# err = |half1 - half2| / 2 ; in-house WHAM, R/TS1 as its barrier search, INT over the whole profile
+asm5    10.94  0.12   3.37  0.16    0.502    4.002    6.802
+us      10.73  0.09   4.99  0.58   -3.034   -1.014    0.286
+asm24   11.25  0.01   3.98  0.14    0.617    4.317    7.117
+# CVs at the stationary points: CV1 CV2 CV3 CV4 CV5 CV6 CV7 (A); nan = not a CV of that run
+asm5 R      1.75   0.99   2.84   1.82    nan    nan  -0.28
+asm5 TS1    1.53   1.03   2.19   2.65    nan    nan   0.07
+asm5 INT    1.01   1.72   1.71   3.14    nan    nan   0.31
+us   R      1.80   0.99   3.01   1.76   2.08   2.69  -0.31   (window 1, xi0 = -3.05)
+us   TS1    1.52   1.03   2.25   2.70   2.11   2.71   0.06   (window 21, xi0 = -1.05)
+us   INT    1.01   1.70   1.72   2.99   2.09   2.66   0.30   (window 34, xi0 = +0.25)

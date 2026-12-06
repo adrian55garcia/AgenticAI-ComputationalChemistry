@@ -1,0 +1,6 @@
+# keep Unix line endings for scripts and Amber inputs, even when edited on Windows
+*.sh   text eol=lf
+*.py   text eol=lf
+*.f90  text eol=lf
+asm_5cv/setup/* text eol=lf
+us_xi/setup/**  text eol=lf

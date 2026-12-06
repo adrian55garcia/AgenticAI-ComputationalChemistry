@@ -1,0 +1,3 @@
+numpy>=1.21
+matplotlib>=3.5
+scipy>=1.5   # only for us_xi/setup/cv7_from_nc.py (reads NetCDF trajectories)

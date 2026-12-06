@@ -1,0 +1,31 @@
+US window 18 xi0=-1.350: production 20 ps
+&cntrl
+  imin      = 0,        ! molecular dynamics
+  ntx       = 5,        ! read coordinates and velocities
+  irest     = 1,        ! continue the dynamics with those velocities
+  ntf       = 1, ntc = 1,   ! no SHAKE (proton transfer)
+  ntt       = 3, gamma_ln = 5.0, temp0 = 300.0,   ! Langevin, 300 K
+  ntb       = 1, cut = 10.0,                      ! NVT, PME
+  nstlim    = 20000, dt = 0.001,              ! 1 fs
+  ntpr      = 100, ntwr = 1000, ntwx = 50, ntxo = 1,
+  ifqnt     = 1,
+  nmropt    = 1,
+  ig        = -1,       ! random seed from the clock
+/
+&qmmm
+  qmmask    = '@479-494, 501-508, 1893-1901, 4548-4565, 4598-4615, 7074-7117, 53451-53453, 7542-7550',
+  qmcharge  = 0,
+  qmshake   = 0,
+  qm_theory = DFTB3,
+  dftb_slko_path = '/path/to/dftb3_par_OPhyd',
+  qm_ewald  = 1,
+  qm_pme    = 1,
+  writepdb  = 0,
+  qmcut     = 10.0
+/
+&wt type='DUMPFREQ', istep1 = 1, /
+&wt type='END', /
+DISANG=w18/restr
+DUMPAVE=w18/prod.dumpave
+LISTIN=POUT
+LISTOUT=POUT
